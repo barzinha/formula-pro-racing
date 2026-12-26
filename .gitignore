@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-cvm/
+.bun-cache/
+*.db
+*.db-journal
+.env
+*.tsbuildinfo
+.DS_Store
